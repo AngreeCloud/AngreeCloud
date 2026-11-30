@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="214" viewBox="0 0 360 214" role="img" aria-label="GitHub stats">
+  <style>
+    text {
+      font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif;
+      font-variant-numeric: tabular-nums;
+    }
+  </style>
+  <rect x="0.5" y="0.5" width="359" height="213" rx="8" fill="#0d1117" stroke="#30363d" />
+  <text x="28" y="40" fill="#58a6ff" font-size="18" font-weight="600">GitHub Stats</text>
+  <line x1="28" y1="54" x2="332" y2="54" stroke="#30363d" stroke-width="1" />
+  <text x="28" y="84" fill="#8b949e" font-size="14">Stars</text>
+  <text x="332" y="84" text-anchor="end" fill="#e6edf3" font-size="14" font-weight="600">3</text>
+  <text x="28" y="110" fill="#8b949e" font-size="14">Commits</text>
+  <text x="332" y="110" text-anchor="end" fill="#e6edf3" font-size="14" font-weight="600">523</text>
+  <text x="28" y="136" fill="#8b949e" font-size="14">Pull requests</text>
+  <text x="332" y="136" text-anchor="end" fill="#e6edf3" font-size="14" font-weight="600">51</text>
+  <text x="28" y="162" fill="#8b949e" font-size="14">Issues</text>
+  <text x="332" y="162" text-anchor="end" fill="#e6edf3" font-size="14" font-weight="600">32</text>
+  <text x="28" y="188" fill="#8b949e" font-size="14">Contributed to</text>
+  <text x="332" y="188" text-anchor="end" fill="#e6edf3" font-size="14" font-weight="600">8</text>
+</svg>
