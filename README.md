@@ -1,22 +1,17 @@
-<table>
-  <tr>
-    <td width="36%" valign="top">
-      <img src="assets/portrait.jpg" width="100%" alt="" />
-    </td>
-    <td valign="top">
-      <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=34&duration=3000&pause=1400&color=E8E8E8&vCenter=true&width=420&lines=Angry+Cloud" alt="" />
-      <p><sub>/ˈæŋ.ɡriˌklaʊd/</sub></p>
-      <p><em>An old nickname that stuck. I'm a reasonably patient person, in reality.</em></p>
-      <p>
-        <strong>Backend developer</strong><br>
-        <strong>Engineering student</strong><br>
-        <strong>Freelancer</strong>
-      </p>
-      <hr>
-      <p><sub>← Disclaimer: This is a picture of Michael Corleone (Al Pacino) from <em>The Godfather</em> (1972). I don't post myself online.</sub></p>
-    </td>
-  </tr>
-</table>
+<img src="assets/portrait.jpg" width="34%" align="left" alt="" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=34&duration=3000&pause=1400&color=E8E8E8&vCenter=true&width=420&lines=Angry+Cloud" alt="" /><br>
+<p><sub>/ˈæŋ.ɡriˌklaʊd/</sub></p>
+<p><em>An old nickname that stuck. I'm a reasonably patient person, in reality.</em></p>
+<p>
+<strong>Backend developer</strong><br>
+<strong>Engineering student</strong><br>
+<strong>Freelancer</strong>
+</p>
+<hr width="60%" align="right">
+<p><sub>← Disclaimer: This is a picture of Michael Corleone (Al Pacino) from <em>The Godfather</em> (1972). I don't post myself online.</sub></p>
+
+<br clear="all" />
 
 ---
 
